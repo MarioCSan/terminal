@@ -1,0 +1,154 @@
+/* Additional theme effects */
+
+html[data-theme="synth"] body {
+  background-color: #0a0e27;
+  color: #00f5ff;
+}
+
+html[data-theme="synth"] h1,
+html[data-theme="synth"] h2,
+html[data-theme="synth"] h3 {
+  text-shadow: 0 0 20px rgba(255, 16, 240, 0.5), 0 0 40px rgba(0, 245, 255, 0.3);
+  color: #ff10f0;
+}
+
+html[data-theme="synth"] .terminal {
+  box-shadow: 0 0 30px rgba(255, 16, 240, 0.3), 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+
+html[data-theme="barbie"] body {
+  background-color: #ffe4e1;
+  color: #c71585;
+}
+
+html[data-theme="barbie"] h1,
+html[data-theme="barbie"] h2,
+html[data-theme="barbie"] h3 {
+  text-shadow: 0 0 10px rgba(255, 20, 147, 0.3);
+  color: #ff1493;
+}
+
+html[data-theme="barbie"] .terminal {
+  box-shadow: 0 0 30px rgba(255, 20, 147, 0.2), 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+html[data-theme="obi"] body {
+  background-color: #001a33;
+  color: #ffd700;
+}
+
+html[data-theme="obi"] h1,
+html[data-theme="obi"] h2,
+html[data-theme="obi"] h3 {
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+  color: #ffd700;
+}
+
+html[data-theme="obi"] .terminal {
+  box-shadow: 0 0 30px rgba(30, 144, 255, 0.2), 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+
+/* Matrix Theme */
+html[data-theme="matrix"] body {
+  background-color: #000000;
+  color: #00ff00;
+  font-weight: 600;
+}
+
+html[data-theme="matrix"] h1,
+html[data-theme="matrix"] h2,
+html[data-theme="matrix"] h3 {
+  text-shadow: 0 0 10px rgba(0, 255, 0, 0.8), 0 0 20px rgba(0, 255, 0, 0.4);
+  color: #00ff00;
+  letter-spacing: 2px;
+}
+
+html[data-theme="matrix"] .terminal {
+  box-shadow: 0 0 40px rgba(0, 255, 0, 0.5), 0 0 80px rgba(0, 255, 0, 0.2), inset 0 0 30px rgba(0, 255, 0, 0.05);
+  border-color: #00ff00;
+}
+
+html[data-theme="matrix"] .input,
+html[data-theme="matrix"] .prompt {
+  text-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+/* Ubuntu Theme */
+html[data-theme="ubuntu"] body {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+html[data-theme="ubuntu"] h1,
+html[data-theme="ubuntu"] h2,
+html[data-theme="ubuntu"] h3 {
+  color: #f95307;
+}
+
+html[data-theme="ubuntu"] .terminal {
+  border-color: #f95307;
+  box-shadow: 0 2px 10px rgba(249, 83, 7, 0.2), 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+html[data-theme="ubuntu"] .header {
+  background-color: #f95307;
+  border-color: #f95307;
+}
+
+html[data-theme="ubuntu"] .header h3,
+html[data-theme="ubuntu"] .header .indicators,
+html[data-theme="ubuntu"] .header .indicator {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* Ubuntu Dark Theme */
+html[data-theme="ubuntudark"] body {
+  background-color: #2c001e;
+  color: #ffffff;
+}
+
+html[data-theme="ubuntudark"] h1,
+html[data-theme="ubuntudark"] h2,
+html[data-theme="ubuntudark"] h3 {
+  color: #ff9a57;
+  text-shadow: 0 0 10px rgba(233, 84, 32, 0.3);
+}
+
+html[data-theme="ubuntudark"] .terminal {
+  border-color: #e95420;
+  box-shadow: 0 0 30px rgba(233, 84, 32, 0.1), 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+
+html[data-theme="ubuntudark"] .header {
+  background-color: #1a0012;
+  border-color: #e95420;
+}
+
+/* Spicy Theme */
+html[data-theme="spicy"] body {
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+html[data-theme="spicy"] h1,
+html[data-theme="spicy"] h2,
+html[data-theme="spicy"] h3 {
+  color: #ff9900;
+  text-shadow: 0 0 15px rgba(255, 153, 0, 0.4);
+}
+
+html[data-theme="spicy"] .terminal {
+  border-color: #ff9900;
+  box-shadow: 0 0 30px rgba(255, 153, 0, 0.2), 0 20px 60px rgba(0, 0, 0, 0.9);
+}
+
+html[data-theme="spicy"] .header {
+  background-color: #000000;
+  border-color: #ff9900;
+}
+
+html[data-theme="spicy"] .input,
+html[data-theme="spicy"] .prompt {
+  text-shadow: 0 0 5px rgba(255, 153, 0, 0.3);
+}

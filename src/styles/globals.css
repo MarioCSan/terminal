@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app {
+  width: 100%;
+  height: 100%;
+}
+
+input {
+  font: inherit;
+}
+
+/* Dark theme (default) */
+html[data-theme="dark"] {
+  --primary: #0066cc;
+  --primary-dark: #004a99;
+  --primary-light: #3385dd;
+  --accent-color: #00ff00;
+
+  --bg-primary: #0f1419;
+  --bg-secondary: #1a1f2e;
+  --bg-tertiary: #2a3a52;
+  --bg-terminal: #0f1419;
+  --bg-header: #1a1f2e;
+
+  --text-primary: #cbd5e1;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #64748b;
+}
+
+/* Light theme */
+html[data-theme="light"] {
+  --primary: #0066cc;
+  --primary-dark: #004a99;
+  --primary-light: #3385dd;
+  --accent-color: #00cc00;
+
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f7fa;
+  --bg-tertiary: #e2e8f0;
+  --bg-terminal: #ffffff;
+  --bg-header: #f5f7fa;
+
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-tertiary: #94a3b8;
+}
+
+/* Synthwave theme */
+html[data-theme="synth"] {
+  --primary: #ff10f0;
+  --primary-dark: #dd00dd;
+  --primary-light: #ff55ff;
+  --accent-color: #00f5ff;
+
+  --bg-primary: #0a0e27;
+  --bg-secondary: #1a1033;
+  --bg-tertiary: #2a1a4a;
+  --bg-terminal: #0a0e27;
+  --bg-header: #1a1033;
+
+  --text-primary: #00f5ff;
+  --text-secondary: #ff10f0;
+  --text-tertiary: #ffaa00;
+}
+
+/* Barbie theme */
+html[data-theme="barbie"] {
+  --primary: #ff1493;
+  --primary-dark: #ff0066;
+  --primary-light: #ff69b4;
+  --accent-color: #ffb6c1;
+
+  --bg-primary: #ffe4e1;
+  --bg-secondary: #ffd6e0;
+  --bg-tertiary: #ffc8d8;
+  --bg-terminal: #ffe4e1;
+  --bg-header: #ffd6e0;
+
+  --text-primary: #c71585;
+  --text-secondary: #ff1493;
+  --text-tertiary: #ff69b4;
+}
+
+/* Obi-Wan theme */
+html[data-theme="obi"] {
+  --primary: #1e90ff;
+  --primary-dark: #0066ff;
+  --primary-light: #4da6ff;
+  --accent-color: #ffd700;
+
+  --bg-primary: #001a33;
+  --bg-secondary: #003366;
+  --bg-tertiary: #004d99;
+  --bg-terminal: #001a33;
+  --bg-header: #003366;
+
+  --text-primary: #ffd700;
+  --text-secondary: #87ceeb;
+  --text-tertiary: #4da6ff;
+}
+
+/* Matrix theme */
+html[data-theme="matrix"] {
+  --primary: #00ff00;
+  --primary-dark: #00cc00;
+  --primary-light: #33ff33;
+  --accent-color: #00ff00;
+
+  --bg-primary: #000000;
+  --bg-secondary: #0a0a0a;
+  --bg-tertiary: #151515;
+  --bg-terminal: #000000;
+  --bg-header: #0a0a0a;
+
+  --text-primary: #00ff00;
+  --text-secondary: #00ff00;
+  --text-tertiary: #00cc00;
+}
+
+/* Ubuntu theme */
+html[data-theme="ubuntu"] {
+  --primary: #f95307;
+  --primary-dark: #dd4814;
+  --primary-light: #ff6e1a;
+  --accent-color: #ffffff;
+
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5f5;
+  --bg-tertiary: #e8e8e8;
+  --bg-terminal: #ffffff;
+  --bg-header: #f5f5f5;
+
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+}
+
+/* Ubuntu Dark theme */
+html[data-theme="ubuntudark"] {
+  --primary: #e95420;
+  --primary-dark: #c23410;
+  --primary-light: #ff6e4a;
+  --accent-color: #ff9a57;
+
+  --bg-primary: #2c001e;
+  --bg-secondary: #1a0012;
+  --bg-tertiary: #3d0025;
+  --bg-terminal: #2c001e;
+  --bg-header: #1a0012;
+
+  --text-primary: #ffffff;
+  --text-secondary: #ff9a57;
+  --text-tertiary: #e95420;
+}
+
+/* Spicy theme */
+html[data-theme="spicy"] {
+  --primary: #ff9900;
+  --primary-dark: #ff7700;
+  --primary-light: #ffaa00;
+  --accent-color: #ff9900;
+
+  --bg-primary: #0f0f0f;
+  --bg-secondary: #1a1a1a;
+  --bg-tertiary: #252525;
+  --bg-terminal: #0f0f0f;
+  --bg-header: #000000;
+
+  --text-primary: #ffffff;
+  --text-secondary: #ffaa00;
+  --text-tertiary: #ff7700;
+}
