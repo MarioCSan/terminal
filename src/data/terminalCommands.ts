@@ -288,8 +288,8 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
       '  experience - Experiencia profesional',
       '  education  - Formación académica',
       '  contact    - Información de contacto',
-      '  themes     - Cambiar tema 🎨',
-      '  languages  - Cambiar idioma 🌐',
+      '  themes     - Cambiar tema',
+      '  languages  - Cambiar idioma',
       '  cd         - Cambiar directorio',
       '  cat        - Ver contenido de archivo',
       '  ls         - Listar carpetas (long format)',
@@ -300,10 +300,10 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
     ],
     about: [
       '> Mario Canales Sánchez',
-      '> Ingeniero Backend & Arquitecto Cloud',
+      '> Desarrollador Backend & Cloud',
       '> Construyendo sistemas robustos y escalables',
-      '> 10+ años de experiencia',
-      '> La lógica es hermosa ✨',
+      '> 4+ años de experiencia',
+      '> El código limpio es todo',
     ],
     skills: [
       '> Backend & Cloud: .NET 8/9, C#, Azure Services, Docker, Kubernetes',
@@ -312,9 +312,9 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
       '> DevOps: CI/CD, GitHub Actions, Terraform, Azure DevOps',
     ],
     projects: [
-      '> Cache Distribuido - 50K req/s throughput',
-      '> Procesador de Pagos en Tiempo Real - 2M transacciones diarias',
-      '> Plataforma de Análisis - 1B+ eventos diarios',
+      '> alphaSIGCore - agente de Polymarket, inputs de 10K req/s manegados por una IA propia para obtener los mejorres resultados en cada mercado',
+      '> (T)Procesador de Pagos en Tiempo Real - 2M transacciones diarias',
+      '> (T)Plataforma de Análisis - 1B+ eventos diarios',
       '> API Gateway con Service-Mesh - 50K conexiones concurrentes',
     ],
     experience: [
@@ -334,9 +334,8 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
     ],
     contact: [
       '> Email: canalessanchezmario@gmail.com',
-      '> GitHub: github.com/mariocdev',
+      '> GitHub: github.com/mariocsan',
       '> LinkedIn: linkedin.com/in/mario-canales',
-      '> Twitter: @mariocdev',
     ],
     ls: [
       'total 48',
@@ -352,7 +351,7 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
     ],
     whoami: [
       '$ whoami',
-      'mario@portfolio:~$',
+      'guest@mario-portfolio:~$',
     ],
     themes: [
       '> Temas disponibles:',
@@ -427,10 +426,10 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
     ],
     about: [
       '> Mario Canales Sánchez',
-      '> Backend Engineer & Cloud Architect',
+      '> Backend Developer & Cloud Architect',
       '> Building robust, scalable systems',
-      '> 10+ years of experience',
-      '> Logic is beautiful ✨',
+      '> 4+ years of experience',
+      '> Clean code is everything',
     ],
     skills: [
       '> Backend & Cloud: .NET 8/9, C#, Azure Services, Docker, Kubernetes',
@@ -439,13 +438,13 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
       '> DevOps: CI/CD, GitHub Actions, Terraform, Azure DevOps',
     ],
     projects: [
-      '> Distributed Cache Layer - 50K req/s throughput',
+      '> alphaSIGCore - Polymarket agent, handling 10K req/s with custom AI for optimal market results',
       '> Real-Time Payment Processor - 2M daily transactions',
       '> Analytics Platform - 1B+ events daily',
       '> Service-Mesh API Gateway - 50K concurrent connections',
     ],
     experience: [
-      '> Senior Backend Engineer @ TechCorp (2020-2025)',
+      '> Senior Backend Developer @ TechCorp (2020-2025)',
       '  - Architect of distributed systems with .NET and Azure',
       '> Full Stack Developer @ StartupXYZ (2018-2020)',
       '  - SaaS platform development with React and Node.js',
@@ -455,15 +454,14 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
     education: [
       '> Computer Systems Engineering Degree',
       '> Certifications:',
-      '  - Azure Solutions Architect Expert',
-      '  - AWS Certified Solutions Architect',
-      '  - Kubernetes Administrator',
+      '  - Azure certified developer (AZ204)',
+      '  - AWS Certified Developer (DVA-C01)',
+      '  - Google Project management Certified (GCP-PMC)',
     ],
     contact: [
       '> Email: canalessanchezmario@gmail.com',
-      '> GitHub: github.com/mariocdev',
-      '> LinkedIn: linkedin.com/in/mario-canales',
-      '> Twitter: @mariocdev',
+      '> GitHub: github.com/mariocsan',
+      '> LinkedIn: linkedin.com/in/mario-canales', 
     ],
     ls: [
       'total 48',
@@ -479,7 +477,7 @@ export const terminalCommands: Record<'es' | 'en', TerminalCommands> = {
     ],
     whoami: [
       '$ whoami',
-      'mario@portfolio:~$',
+      'guest@mario-portfolio:~$',
     ],
     themes: [
       '> Available themes:',
